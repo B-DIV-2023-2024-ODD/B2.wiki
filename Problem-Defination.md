@@ -56,7 +56,13 @@ step 1: Prepare a list of design functions
 Table 5 : Identified Function 
 
 |sl.no|Functions|
+|-----|---------|
+|01|crane should contains advanced safty features including obstacle detection and emergency stop|
+|02|crane should be suitable for 24/7 operations|
+|03|crane should be require time to time maintainance|
 
+### Problem definition version 1.3 :-
+Design a crane for loading unloading purpose, the crane should be contains time to time maintainance without ignore it, it should be suitable for 24/7 operations , it should be contains
 
 
 
