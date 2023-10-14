@@ -55,7 +55,7 @@ Design a crane for loading unloading purpose, the crane should be maximum liftin
 step 1: Prepare a list of design functions
 Table 5 : Identified Function 
 
-|
+|sl.no|Functions|
 
 
 
