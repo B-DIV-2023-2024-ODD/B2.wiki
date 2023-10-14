@@ -1,11 +1,24 @@
 # Automatic Loading Unloading
-|Sl.no|Questions|Answers|Objectives|Contraints|function|
-|-----|---------|-------|----------|----------|--------|
-1 | Are there any   size or weight restriction for the items it can handle | 10 kg |   |   | yes
-2 | what is the capacity   of self loading machine | 4M3 |   |   |  
-3 | what type of material or products is machine design to load | raw material | yes |   |  
-4 | what is initial cost of machine | 40000 |   |   | yes
-5 |   |   |   |   |  
+
+  | Questions | Answers | Objective | Function | Constraint
+-- | -- | -- | -- | -- | --
+1 | What is the maximum weight capaacity of    crane ? | 25 - 30 tones |   |   | yes
+2 | can the crane be costomized for a specific lifting height ? | yes, we can costomize the cranes lifting height to your requirement | yes |   |  
+3 | What safty measures are in place for automic cranes? | It contains advanced safty features including obstacle detection and   emergency stop |   | yes |  
+4 | Are automatic cranes suitable for 24/7 operations? | yes it suitable for 24/7 operations |   | yes |  
+5 | How does preventative maintainance differ for automatic &   semi-automatic cranes? | The automatic cranes require more specialized sevicing |   | yes |  
+6 | should it able to connect the phone? | yes | yes |   |  
+7 | What is the expected seviece life of the crane? | 10 years |   |   | yes
+8 | what is the estimated weight of machine? | 50 tones |   |   | yes
+9 | Is it easily adaptable in the given condition? | yes |   |   |  
+10 | Maintainance required for the crane? | once a year |   |   | yes
+11 | is it user friendly? | yes | yes |   |  
+12 | Which type of indicator? | alarm | yes |   |  
+13 | What is the expected lifespan of automatic or semi-automatic crane? | 20 years |   | yes | 
+
+
+
+
 
 
 
