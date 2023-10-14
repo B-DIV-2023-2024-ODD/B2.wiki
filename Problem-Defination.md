@@ -19,9 +19,21 @@ A   Belagavi based Industry needs an Automatic or semiautomatic system to reduce
 10 | Maintainance required for the crane? | once a year |   |   | yes
 11 | is it user friendly? | yes | yes |   |  
 12 | Which type of indicator? | alarm | yes |   |  
-13 | What is the expected lifespan of automatic or semi-automatic crane? | 20 years |   | yes | 
+13 | What is the expected lifespan of automatic or semi-automatic crane? | 20 years |   | yes |
+
+## 1.2 Identifying clients Objectives
+step 1: Prepare a list of design objectives
 
 
+
+Table 3: objectives identified
+
+|sl.no|Objectives|
+|-----|----------|
+|01| crane should be costomized for a specific lifting height |
+|02| crane should be able to connect the phone|
+|03| crane should be user friendly|
+|04| crane should be contain alarm indicator|
 
 
 
