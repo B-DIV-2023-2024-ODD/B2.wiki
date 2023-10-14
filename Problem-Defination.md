@@ -35,6 +35,23 @@ Table 3: objectives identified
 |03| crane should be user friendly|
 |04| crane should be contain alarm indicator|
 
+### Problem defination version 1.1 :-
+Design a crane for loading unloading purpose , the crane should be costomized for specific lifting height , it should be connect the phone and it should be user friendly and contains alarm indicator.
+
+## 1.3 Identify constraints
+Step 1 : Prepare a list of design constraints
+Table 4 : Identified constraints
+|sl.no|constraints|
+|-----|-----------|
+|01|The crane should be maximum lifting capacity of 25 - 30 tones|
+|02|The crane should be 10 years expected service life|
+|03|The crane should be medium weighted|
+|04|The crane should be require maintainance once in a year|
+
+
+### Problem definition version 1.2
+Design a crane for loading unloading purpose, the crane should be maximum lifting capacity of 25 - 30 tones , it should be 10 years expected service life , it should be medium weighted , it require maintainace once a year. 
+
 
 
 
