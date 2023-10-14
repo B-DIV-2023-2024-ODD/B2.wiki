@@ -51,6 +51,11 @@ Table 4 : Identified constraints
 
 ### Problem definition version 1.2
 Design a crane for loading unloading purpose, the crane should be maximum lifting capacity of 25 - 30 tones , it should be 10 years expected service life , it should be medium weighted , it require maintainace once a year. 
+## 1.2 Establish Functions
+step 1: Prepare a list of design functions
+Table 5 : Identified Function 
+
+|
 
 
 
