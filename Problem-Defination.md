@@ -1,4 +1,9 @@
-# Automatic Loading Unloading
+# Need Statement
+## Automatic loading & unloading (crane)
+
+A   Belagavi based Industry needs an Automatic or semiautomatic system to reduce   human effort and safety while loading-unloading the raw materials into the   production system to decrease the production time and increase the   quality.
+
+
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
