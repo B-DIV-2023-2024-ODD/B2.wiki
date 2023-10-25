@@ -15,7 +15,7 @@ Sensing | 6|
 
 
 
-
+# [Task.2:Pugh chart](https://github.com/B-DIV-2023-2024-ODD/B10/wiki/Conceptual-Selection#task2pugh-chart)
 |Design Objectives|design 1|design 2|design 3|design 4|
 |-----------------|--------|--------|--------|--------|
 Safety | 10 | + | ++ | ++ |  
