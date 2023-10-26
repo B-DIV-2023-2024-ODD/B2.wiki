@@ -27,13 +27,9 @@ Automated Operation | 7 | + | - | - |   
 Energy efficiency | 10 | + | - | + |  
 Use of standard parts | 6 | - | - | + |  
 cost | 5 | -- | + | - |  
-Score(+) |   |  |  |  |  
-Score(-) |   |  |  |  |  
-Total |   |  |  |  |
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+Score(+) |   |59  | 49 | 69 |  
+Score(-) |   |12  | 29 | 18 |  
+Total |   |47  | 20 | 51 |
 
 
 
