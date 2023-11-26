@@ -31,6 +31,50 @@ Score(+) |   |datum | 49 | 69 |  
 Score(-) |   |datum | 29 | 18 |  
 Total |   |_| 20 | 51 |
 
+## Activity 2.2 :Subsystem List
+
+
+|SL. No. | Subsystem|
+|--------|----------|
+1 | Sensing Unit
+2 | Lifting Unit
+3 | Placing   unit
+4 | Indicating   unit
+
+## Activity 3 :Interaction Details
+
+
+Sensing unit | Subsystem   1 | Subsystem   2 | Subsystem   3
+-- | -- | -- | --
+Spatial | yes | - | -
+Data | - | - | yes
+Material | yes | yes | yes
+
+
+
+
+Lifting unit | Subsystem   1 | Subsystem   2 | Subsystem   3
+-- | -- | -- | --
+Spatial | - | - | -
+Data | - | - | -
+Material | yes | yes | yes
+
+
+
+Placing unit | Subsystem   1 | Subsystem   2 | Subsystem   3
+-- | -- | -- | --
+Spatial | - | yes | -
+Data | yes | - | -
+Material | yes | yes | yes
+
+
+
+
+Indicating unit | Subsystem   1 | Subsystem   2 | Subsystem   3
+-- | -- | -- | --
+Spatial | - | yes | -
+Data | - | yes | -
+Material | yes | yes | yes
 
 
 
