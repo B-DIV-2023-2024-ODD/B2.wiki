@@ -31,6 +31,36 @@ Score(+) |   |datum | 49 | 69 |  
 Score(-) |   |datum | 29 | 18 |  
 Total |   |_| 20 | 51 |
 
+
+## Justification Of Given Score
+
+Design   No. | Objective | Score   Allocated | Justification   for the Score
+-- | -- | -- | --
+1 | Power   consumption | 6 | consumes   suitable amount of electricity
+Ease   of Use | 7 | it   is easy to use
+Portability | 7 | Easy to move from the use of belt
+Maintenance | 8 | High maintenance
+Cost | 8 | it   is does not contain more standard part
+2 | Power   consumption | 0 | DATUM
+Ease   of Use | 0 | DATUM
+Portability | 0 | DATUM
+Maintenance | 0 | DATUM
+Cost | 0 | DATUM
+3 | Power   consumption | 8 | Less   electricity consumption
+Ease   of Use | 7 | light   weighted
+Portability | 9 | Fully atomatic
+Maintenance | 8 | High maintenance
+Cost | 10 | affordable   cost
+4 | Power   consumption | 8 | High power consumption
+Ease   of Use | 6 | heavy   in weight
+Portability | 5 | contain   many standard part which required
+Maintenance | 7 | less   maintenance
+Cost |   |  
+
+
+
+
+
 ## Activity 2.2 :Subsystem List
 
 
