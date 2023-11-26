@@ -34,6 +34,8 @@ Total |   |_| 20 | 51 |
 
 ## Justification Of Given Score
 
+
+
 Design   No. | Objective | Score   Allocated | Justification   for the Score
 -- | -- | -- | --
 1 | Power   consumption | 6 | consumes   suitable amount of electricity
@@ -56,6 +58,11 @@ Ease   of Use | 6 | heavy   in weight
 Portability | 5 | contain   many standard part which required
 Maintenance | 7 | less   maintenance
 Cost |   |  
+
+
+
+
+
 
 
 
